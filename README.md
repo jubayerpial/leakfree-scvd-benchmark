@@ -119,8 +119,7 @@ Sanctuary, Slither and Salzano et al. when you use those parts.
 
 ## Notes
 
-The code was written with the help of an AI assistant (Claude, Anthropic),
-as declared in the paper. The author checked and ran all of it, and is
+The code was run on Google Colab. The author checked and ran all of it, and is
 responsible for it.
 
 Contact: Al Jubayer Pial, University of Technology Sydney
