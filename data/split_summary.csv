@@ -1,0 +1,13 @@
+chain,year,split,contracts
+bsc,2021,bsc_test,1793
+bsc,2022,bsc_test,5332
+bsc,2023,bsc_test,869
+ethereum,2016,eth_train,2
+ethereum,2017,eth_train,161
+ethereum,2018,eth_train,950
+ethereum,2019,eth_train,75
+ethereum,2020,eth_train,637
+ethereum,2021,eth_train,2121
+ethereum,2021,eth_val,696
+ethereum,2022,eth_test_time,4675
+ethereum,2023,eth_test_time,1206

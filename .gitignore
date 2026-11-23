@@ -1,0 +1,15 @@
+# Downloaded contract source code: never commit (no redistribution licence)
+data/sources/
+data/exploits/
+data/corpus.jsonl.gz
+smart-contract-sanctuary-*/
+DeFiHackLabs/
+salzano/
+data/salzano_slither.jsonl
+# Large or machine-specific files
+data/emb/
+data/logs/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/

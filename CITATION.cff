@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper and this repository."
+title: "Leak-free smart contract vulnerability benchmark and DeFi-behaviour detector"
+type: software
+authors:
+  - family-names: Pial
+    given-names: Al Jubayer
+    affiliation: "University of Technology Sydney"
+    orcid: "https://orcid.org/0009-0000-0160-674X"
+license: MIT
+date-released: "2026-11-24"
+keywords:
+  - smart contracts
+  - vulnerability detection
+  - DeFi exploits
+  - benchmark
+  - data leakage
+preferred-citation:
+  type: article
+  title: "Tool-Label Benchmarks Mislead Smart Contract Vulnerability Detection: A Leak-Free Evaluation and a DeFi-Behaviour Detector Trained on Real Exploits"
+  authors:
+    - family-names: Pial
+      given-names: Al Jubayer
+      orcid: "https://orcid.org/0009-0000-0160-674X"
+  year: 2026
+  notes: "Under review."

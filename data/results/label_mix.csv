@@ -1,0 +1,22 @@
+chain,part,pattern,auc_bsc_CodeBERT,auc_bsc_Random Forest,auc_eth_CodeBERT,auc_eth_Random Forest,bsc,bsc_reweighted,eth
+both,class share,reentrancy,,,,,0.4842,,0.4284
+both,class share,timestamp,,,,,0.405,,0.3154
+both,class share,unchecked_call,,,,,0.3188,,0.1234
+both,class share,arbitrary_send,,,,,0.2461,,0.1566
+both,pattern,reentrancy only,0.8836,0.9253,0.8005,0.8639,0.1122,,0.2778
+both,pattern,reentrancy + timestamp,0.948,0.9864,0.8614,0.9555,0.1239,,0.186
+both,pattern,timestamp only,0.8425,0.9247,0.7548,0.9069,0.1185,,0.1503
+both,pattern,reentrancy + timestamp + unchecked_call,0.959,0.9869,0.8958,0.9805,0.1106,,0.038
+both,pattern,reentrancy + timestamp + unchecked_call + arbitrary_send,0.9522,0.9937,0.921,0.991,0.1028,,0.0284
+both,pattern,reentrancy + timestamp + arbitrary_send,0.9551,0.9934,0.9023,0.9879,0.0788,,0.0563
+both,pattern,unchecked_call only,0.7687,0.8631,0.6475,0.8026,0.0791,,0.0417
+both,pattern,reentrancy + arbitrary_send,0.9184,0.9742,0.8517,0.9311,0.0627,,0.0597
+both,pattern,reentrancy + unchecked_call,0.8881,0.9485,0.8074,0.9189,0.0638,,0.0332
+both,pattern,arbitrary_send only,0.8126,0.8748,0.6596,0.7493,0.0309,,0.0422
+both,pattern,reentrancy + unchecked_call + arbitrary_send,0.9214,0.9773,0.8641,0.9631,0.047,,0.0175
+both,pattern,timestamp + unchecked_call,0.8842,0.9692,0.825,0.9587,0.0351,,0.0183
+both,pattern,timestamp + arbitrary_send,0.8823,0.976,0.8612,0.9664,0.0109,,0.027
+both,pattern,unchecked_call + arbitrary_send,0.7564,0.8581,0.7292,0.8648,0.0174,,0.0149
+both,pattern,timestamp + unchecked_call + arbitrary_send,0.8956,0.975,0.8865,0.9837,0.0063,,0.0087
+bsc,reweighted,Random Forest,,,,,0.9538,0.9462,0.9082
+bsc,reweighted,CodeBERT,,,,,0.8986,0.8915,0.8116

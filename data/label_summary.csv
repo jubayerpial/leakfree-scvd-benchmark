@@ -1,0 +1,12 @@
+class,eth_train,eth_val,eth_test_time,bsc_test
+reentrancy,1016,277,2476,3795
+unchecked_call,616,96,713,2499
+timestamp,1268,242,1823,3174
+tx_origin,31,22,208,143
+delegatecall,66,14,176,123
+arbitrary_send,478,95,905,1929
+selfdestruct,12,0,5,5
+locked_ether,243,17,280,643
+weak_randomness,145,34,165,249
+uninitialized_storage,144,18,239,512
+any_vulnerability,2255,460,3796,5758

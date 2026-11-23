@@ -1,0 +1,19 @@
+ours,other,diff,lo,hi,p
+DeFi-LR (ours),DeFi words,0.1388,0.0647,0.2114,0.0
+DeFi-LR (ours),Random Forest (strict),0.1583,0.073,0.2451,0.0
+DeFi-LR (ours),Random Forest (main-4),0.1849,0.1128,0.2566,0.0
+DeFi-LR (ours),CodeBERT (main-4),0.2108,0.1403,0.2766,0.0
+DeFi-LR (ours),Slither (main-4),0.2036,0.1395,0.2621,0.0
+DeFi-LR (ours),Size (tokens),0.1609,0.0953,0.2192,0.0
+DeFi-GBM (ours),DeFi words,0.1392,0.0555,0.2183,0.001
+DeFi-GBM (ours),Random Forest (strict),0.1586,0.0686,0.244,0.002
+DeFi-GBM (ours),Random Forest (main-4),0.1852,0.1024,0.2704,0.0
+DeFi-GBM (ours),CodeBERT (main-4),0.2112,0.1335,0.2911,0.0
+DeFi-GBM (ours),Slither (main-4),0.2039,0.1385,0.2661,0.0
+DeFi-GBM (ours),Size (tokens),0.1613,0.1021,0.2197,0.0
+"Risk sum (ours, no training)",DeFi words,-0.0247,-0.0938,0.0463,0.491
+"Risk sum (ours, no training)",Random Forest (strict),-0.0052,-0.091,0.0807,0.916
+"Risk sum (ours, no training)",Random Forest (main-4),0.0214,-0.0422,0.088,0.479
+"Risk sum (ours, no training)",CodeBERT (main-4),0.0473,-0.0249,0.1143,0.182
+"Risk sum (ours, no training)",Slither (main-4),0.0401,-0.0175,0.102,0.207
+"Risk sum (ours, no training)",Size (tokens),-0.0026,-0.0634,0.062,0.875

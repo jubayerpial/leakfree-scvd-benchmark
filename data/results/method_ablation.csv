@@ -1,0 +1,11 @@
+group,n_features,without_size,without_size_defi,only_size,only_size_defi,full_size,full_size_defi
+callbacks,1,0.6687,0.6526,0.571,0.5292,0.7267,0.7065
+price reads,2,0.7161,0.688,0.6161,0.6112,0.7267,0.7065
+payouts / own balance,3,0.7157,0.7006,0.5454,0.5368,0.7267,0.7065
+mint / privileged writes,2,0.7254,0.7065,0.4733,0.5033,0.7267,0.7065
+share & division maths,2,0.7236,0.7058,0.6022,0.5877,0.7267,0.7065
+signatures,2,0.7296,0.7102,0.5459,0.5453,0.7267,0.7065
+swaps / fees,3,0.7164,0.6928,0.5833,0.5807,0.7267,0.7065
+low-level calls,1,0.7225,0.6961,0.5324,0.5498,0.7267,0.7065
+risky combinations,9,0.7241,0.7034,0.5883,0.5863,0.7267,0.7065
+structure & guards,7,0.6652,0.6526,0.6212,0.5903,0.7267,0.7065

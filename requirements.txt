@@ -1,0 +1,11 @@
+# Analysis (steps 10-22, quick_check.py). Tested on Google Colab (Python 3).
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.5
+matplotlib>=3.8
+tqdm>=4.66
+requests>=2.31
+# Benchmark rebuild (steps 6-9): Slither and Solidity compilers
+slither-analyzer==0.11.6
+# CodeBERT (step 12, GPU): install separately if needed
+#   pip install torch transformers

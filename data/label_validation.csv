@@ -1,0 +1,17 @@
+rule,category,tp,fp,fn,precision,recall,f1
+loose (any class),any,731,349,113,0.677,0.866,0.76
+main 4 classes,any,722,197,122,0.786,0.855,0.819
+"High impact, conf Med/High",any,511,140,333,0.785,0.605,0.684
+"STRICT (High impact, conf High)",any,78,41,766,0.655,0.092,0.162
+loose (any class),reentrancy,46,422,26,0.098,0.639,0.17
+loose (any class),unchecked_low_calls,138,374,22,0.27,0.863,0.411
+loose (any class),time_manipulation,468,152,18,0.755,0.963,0.846
+loose (any class),bad_randomness,4,35,8,0.103,0.333,0.157
+loose (any class),access_control,22,210,57,0.095,0.278,0.141
+loose (any class),denial_service,11,163,140,0.063,0.073,0.068
+"STRICT (High impact, conf High)",reentrancy,0,0,72,nan,0.0,nan
+"STRICT (High impact, conf High)",unchecked_low_calls,0,0,160,nan,0.0,nan
+"STRICT (High impact, conf High)",time_manipulation,0,0,486,nan,0.0,nan
+"STRICT (High impact, conf High)",bad_randomness,0,0,12,nan,0.0,nan
+"STRICT (High impact, conf High)",access_control,9,110,70,0.076,0.114,0.091
+"STRICT (High impact, conf High)",denial_service,0,0,151,nan,0.0,nan
