@@ -4,13 +4,13 @@ Size (tokens),50 size bins,0.5534,0.5134,0.5912
 Size (tokens),50 nearest by size,0.5195,0.5059,0.5339
 DeFi words,10 size bins,0.5695,0.5307,0.6076
 DeFi words,50 size bins,0.5691,0.5291,0.6075
-DeFi words,50 nearest by size,0.5579,0.5174,0.5973
+DeFi words,50 nearest by size,0.5578,0.5174,0.5972
 Slither,10 size bins,0.4993,0.4737,0.526
 Slither,50 size bins,0.4956,0.4693,0.5209
 Slither,50 nearest by size,0.4974,0.4694,0.5239
-Random Forest,10 size bins,0.5299,0.4913,0.565
-Random Forest,50 size bins,0.5236,0.4857,0.5623
-Random Forest,50 nearest by size,0.5287,0.4904,0.567
-CodeBERT,10 size bins,0.5096,0.4683,0.5518
-CodeBERT,50 size bins,0.5015,0.4605,0.5383
-CodeBERT,50 nearest by size,0.507,0.4651,0.5503
+Random Forest,10 size bins,0.5216,0.483,0.5584
+Random Forest,50 size bins,0.5172,0.4801,0.5556
+Random Forest,50 nearest by size,0.521,0.4828,0.5584
+CodeBERT,10 size bins,0.5095,0.4681,0.5517
+CodeBERT,50 size bins,0.5014,0.4605,0.5381
+CodeBERT,50 nearest by size,0.5069,0.4648,0.5497

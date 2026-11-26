@@ -1,0 +1,11 @@
+attack_type,train_upto_2024,test_2025_26
+Logic / accounting error,57,42
+Price / oracle manipulation,26,30
+Access control,9,14
+Arbitrary call / input validation,8,11
+Reentrancy,9,1
+Signature / proof verification,4,6
+"Token mechanics (fees, burn, reflection)",2,2
+Flash loan (unspecified),3,0
+Weak randomness,0,2
+Other / unknown,0,1

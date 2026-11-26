@@ -14,8 +14,10 @@ Steps
 2. Clones only the needed folders of smart-contract-sanctuary-ethereum and
    -bsc, at the commit recorded in data/SANCTUARY_COMMITS.txt when present.
 3. Rewrites the `path` column of the data files to point at your copy.
-4. Downloads from Etherscan the contracts made of several files and the hacked
-   contracts (needs ETHERSCAN_API_KEY; cached in data/sources/, resumable).
+4. Downloads from Etherscan the contracts made of several files, the hacked
+   contracts and the verified 2024-2026 contracts of step 24 (needs ETHERSCAN_API_KEY;
+   cached in data/sources/, resumable). Step 26 downloads the remaining Etherscan copies
+   it scans with Semgrep by itself.
 5. Checks every Sanctuary file against the SHA-256 fingerprint in data/dedup.csv.
 
 Afterwards run:  python step10_build_corpus.py  then  python run_all.py
@@ -140,6 +142,12 @@ def etherscan_downloads():
             r = json.loads(line)
             if r.get("source") == "etherscan" or name.startswith("exploit"):
                 todo.append((r["chain"], r["address"]))
+    for chain in config.CHAIN_IDS:                    # verified 2024-2026 contracts (step 24)
+        p = config.DATA / "recent" / f"{chain}_index.csv"
+        if p.exists():
+            for r in csv.DictReader(p.open(newline="")):
+                if r.get("verified") == "1":
+                    todo.append((chain, r["address"].lower()))
     todo = sorted(set(todo))
     missing = [t for t in todo if not (config.DATA / "sources" / t[0] / f"{t[1]}.json").exists()]
     print(f"  {len(todo):,} contracts come from Etherscan; {len(missing):,} still to download")
@@ -194,7 +202,7 @@ def main():
     print("\n3. Pointing the data files at your copy")
     rewrite_paths(files, dest)
     if not args.skip_etherscan:
-        print("\n4. Etherscan downloads (multi-file and hacked contracts)")
+        print("\n4. Etherscan downloads (multi-file, hacked and 2024-2026 contracts)")
         if not config.ETHERSCAN_API_KEY:
             print("  ETHERSCAN_API_KEY is not set: skipped. Set it and run again.")
         else:

@@ -1,27 +1,27 @@
 part,chain,band,model,n,label_rate,auc
-band,Ethereum,< 0.3,Random Forest,1842,0.57,0.9105
+band,Ethereum,< 0.3,Random Forest,1842,0.57,0.9134
 band,Ethereum,< 0.3,CodeBERT,1842,0.57,0.8227
-band,BSC,< 0.3,Random Forest,2226,0.727,0.9621
-band,BSC,< 0.3,CodeBERT,2226,0.727,0.9019
-band,Ethereum,0.3-0.5,Random Forest,1976,0.692,0.9002
-band,Ethereum,0.3-0.5,CodeBERT,1976,0.692,0.7942
-band,BSC,0.3-0.5,Random Forest,3043,0.725,0.9469
+band,BSC,< 0.3,Random Forest,2226,0.727,0.9652
+band,BSC,< 0.3,CodeBERT,2226,0.727,0.902
+band,Ethereum,0.3-0.5,Random Forest,1976,0.692,0.9035
+band,Ethereum,0.3-0.5,CodeBERT,1976,0.692,0.7943
+band,BSC,0.3-0.5,Random Forest,3043,0.725,0.9496
 band,BSC,0.3-0.5,CodeBERT,3043,0.725,0.8717
-band,Ethereum,0.5-0.7,Random Forest,1205,0.621,0.9127
-band,Ethereum,0.5-0.7,CodeBERT,1205,0.621,0.8136
-band,BSC,0.5-0.7,Random Forest,1653,0.646,0.9441
-band,BSC,0.5-0.7,CodeBERT,1653,0.646,0.9025
-band,Ethereum,0.7-0.9,Random Forest,757,0.511,0.8997
-band,Ethereum,0.7-0.9,CodeBERT,757,0.511,0.8086
-band,BSC,0.7-0.9,Random Forest,916,0.562,0.9703
+band,Ethereum,0.5-0.7,Random Forest,1205,0.621,0.9168
+band,Ethereum,0.5-0.7,CodeBERT,1205,0.621,0.8137
+band,BSC,0.5-0.7,Random Forest,1653,0.646,0.9442
+band,BSC,0.5-0.7,CodeBERT,1653,0.646,0.9026
+band,Ethereum,0.7-0.9,Random Forest,757,0.511,0.9056
+band,Ethereum,0.7-0.9,CodeBERT,757,0.511,0.8087
+band,BSC,0.7-0.9,Random Forest,916,0.562,0.9697
 band,BSC,0.7-0.9,CodeBERT,916,0.562,0.9319
-eth,,,Random Forest,,,0.9082
-bsc,,,Random Forest,,,0.9538
-bsc_reweighted_similarity,,,Random Forest,,,0.9546
-bsc_reweighted_size,,,Random Forest,,,0.9527
-bsc_reweighted_both,,,Random Forest,,,0.9514
+eth,,,Random Forest,,,0.9111
+bsc,,,Random Forest,,,0.9554
+bsc_reweighted_similarity,,,Random Forest,,,0.9563
+bsc_reweighted_size,,,Random Forest,,,0.9549
+bsc_reweighted_both,,,Random Forest,,,0.9531
 eth,,,CodeBERT,,,0.8116
 bsc,,,CodeBERT,,,0.8986
 bsc_reweighted_similarity,,,CodeBERT,,,0.9005
-bsc_reweighted_size,,,CodeBERT,,,0.899
-bsc_reweighted_both,,,CodeBERT,,,0.8976
+bsc_reweighted_size,,,CodeBERT,,,0.8991
+bsc_reweighted_both,,,CodeBERT,,,0.8977

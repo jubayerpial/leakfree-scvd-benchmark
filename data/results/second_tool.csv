@@ -1,0 +1,18 @@
+part,item,value_1,value_2,value_3,note
+A,positive rate ETH train,0.5745,,,
+A,positive rate ETH test,0.6696,,,
+A,positive rate BSC,0.7165,,,
+A,positive rate exploits,0.7265,,,
+A,kappa main-4 vs any Semgrep,0.0,,,
+A,kappa reentrancy,0.045,,,
+A,reentrancy both / Slither / Semgrep,1100,7564,2224,
+B,semgrep | Random Forest,0.861,0.886,0.422,[0.387-0.457]
+B,semgrep | CodeBERT,0.788,0.763,0.455,[0.414-0.490]
+B,sg_reentrancy | Random Forest,0.994,0.999,0.447,[0.414-0.482]
+B,sg_reentrancy | CodeBERT,0.965,0.995,0.408,[0.373-0.443]
+B,sg_access control | Random Forest,0.802,0.847,0.543,[0.503-0.584]
+B,sg_access control | CodeBERT,0.753,0.69,0.514,[0.477-0.553]
+C,DeFi-LR (ours),0.726,0.67,0.776,
+C,Semgrep findings,0.555,0.489,0.617,
+C,Semgrep oracle/price rules,0.499,0.498,0.499,
+C,DeFi-LR minus Semgrep findings,0.171,0.097,0.241,0.0000

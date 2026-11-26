@@ -1,13 +1,13 @@
 model,test,seed,roc_auc,auc_lo,auc_hi,n_hacks
-Random Forest,HACKS eth,0,0.6357,,,103
-Random Forest,HACKS eth,1,0.627,,,103
-Random Forest,HACKS eth,2,0.6304,,,103
-Random Forest,HACKS eth,3,0.6249,,,103
-Random Forest,HACKS eth,4,0.6295,,,103
-CodeBERT,HACKS eth,,0.5185,0.4624,0.5729,103
-Random Forest,HACKS bsc,0,0.5603,,,124
-Random Forest,HACKS bsc,1,0.5502,,,124
-Random Forest,HACKS bsc,2,0.5508,,,124
-Random Forest,HACKS bsc,3,0.5536,,,124
-Random Forest,HACKS bsc,4,0.556,,,124
-CodeBERT,HACKS bsc,,0.5524,0.4991,0.6097,124
+Random Forest,HACKS eth,0,0.6262,,,103
+Random Forest,HACKS eth,1,0.6327,,,103
+Random Forest,HACKS eth,2,0.6343,,,103
+Random Forest,HACKS eth,3,0.6371,,,103
+Random Forest,HACKS eth,4,0.6273,,,103
+CodeBERT,HACKS eth,,0.5185,0.4623,0.5728,103
+Random Forest,HACKS bsc,0,0.5586,,,124
+Random Forest,HACKS bsc,1,0.5562,,,124
+Random Forest,HACKS bsc,2,0.5574,,,124
+Random Forest,HACKS bsc,3,0.5639,,,124
+Random Forest,HACKS bsc,4,0.5543,,,124
+CodeBERT,HACKS bsc,,0.5523,0.4991,0.6097,124

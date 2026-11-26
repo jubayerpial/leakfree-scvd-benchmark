@@ -1,7 +1,8 @@
 # Data licence
 
 The data files in `data/` that were created for this work (duplicate clusters,
-splits, Slither findings, labels, attack-type assignments and exclusions,
+splits, Slither and Semgrep findings, labels, attack-type assignments and exclusions,
+the 2024–2026 sampling records and the list of contracts kept after deduplication,
 DeFi-behaviour features, model scores, result tables and figures) are licensed
 under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
@@ -20,7 +21,11 @@ Please cite the paper (see `CITATION.cff`) when you use them.
   incidents (see `OVERRIDES` in `step14_exploit_analysis.py`).
 - **Blockchain data.** Contract addresses, deployment blocks, timestamps,
   transaction hashes and creator addresses are public Ethereum and BNB Smart
-  Chain records.
+  Chain records. Contract names and compiler versions in `recent/` are public
+  verification metadata from Etherscan.
+- **Semgrep rules.** `semgrep_findings.jsonl.gz` lists the names of the
+  Decurity rules (https://github.com/Decurity/semgrep-smart-contracts) that
+  fired on each contract; the rules themselves are not included.
 - **Contract source code is not included.** It comes from the Smart Contract
   Sanctuary (https://github.com/tintinweb/smart-contract-sanctuary-ethereum and
   -bsc) and from Etherscan/BscScan. `get_sources.py` downloads it again.

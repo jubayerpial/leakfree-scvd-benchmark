@@ -1,0 +1,20 @@
+ordinary_pool,method,test_exploits,ordinary,auc_size_matched,lo,hi,p
+Paper pool (deployed before mid-2023),DeFi-LR (ours),109,6778,0.726,0.672,0.778,
+Paper pool (deployed before mid-2023),Design-free LR,109,6778,0.721,0.675,0.767,
+Paper pool (deployed before mid-2023),DeFi words,109,6778,0.588,0.531,0.646,
+Paper pool (deployed before mid-2023),Size,109,6778,0.566,0.539,0.593,
+Paper pool (deployed before mid-2023),DeFi-LR (ours) minus DeFi words,109,6778,0.138,0.068,0.21,0.0000
+Paper pool (deployed before mid-2023),DeFi-LR (ours) minus Size,109,6778,0.16,0.09,0.221,0.0000
+Recent pool (deployed 2024-2026),DeFi-LR (ours),109,2287,0.612,0.561,0.664,
+Recent pool (deployed 2024-2026),Design-free LR,109,2287,0.633,0.578,0.687,
+Recent pool (deployed 2024-2026),DeFi words,109,2287,0.6,0.541,0.658,
+Recent pool (deployed 2024-2026),Size,109,2287,0.544,0.521,0.566,
+Recent pool (deployed 2024-2026),DeFi-LR (ours) minus DeFi words,109,2287,0.011,-0.053,0.077,0.7720
+Recent pool (deployed 2024-2026),DeFi-LR (ours) minus Size,109,2287,0.068,0.011,0.123,0.0170
+"Recent pool, deployed 2025-2026 only",DeFi-LR (ours),109,1322,0.6,0.543,0.656,
+"Recent pool, deployed 2025-2026 only",Design-free LR,109,1322,0.612,0.56,0.668,
+"Recent pool, deployed 2025-2026 only",DeFi words,109,1322,0.619,0.562,0.676,
+"Recent pool, deployed 2025-2026 only",Size,109,1322,0.548,0.525,0.573,
+"Recent pool, deployed 2025-2026 only",DeFi-LR (ours) minus DeFi words,109,1322,-0.02,-0.084,0.051,0.5570
+"Recent pool, deployed 2025-2026 only",DeFi-LR (ours) minus Size,109,1322,0.051,-0.012,0.11,0.0960
+era check,share with Solidity >= 0.8 syntax: paper pool / recent pool / test exploits,,,0.504,0.748,0.633,
